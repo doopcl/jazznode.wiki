@@ -4,7 +4,7 @@ Node.js平台Web Server开(wan)发(ju)框架
 
 ***
 
-如何使用？
+### 如何使用？
 
 运行环境必须安装Node.js组件（详情请点击：https://nodejs.org/en/）
 
@@ -25,7 +25,7 @@ npm install formidable
 控制台输出 `JazzNode HTTP Server running at http://127.0.0.1:8086` 表示服务已经启动，可以访问该地址，项目内置demo，访问站点首页可看到产品介绍页
 
 ***
-v20160414---
+### v20160414---
 * 基本http web server功能（GET,POST请求响应，multipart/form-data表单已支持）；
 * 二级URI路由支持，自定义路由表；
 * serverpage支持（采用art-template模板渲染），RESTful API原生支持（json格式数据返回），静态资源 的访问支持；
