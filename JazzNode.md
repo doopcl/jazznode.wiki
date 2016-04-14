@@ -1,5 +1,3 @@
-#JazzNode
-
 Node.js平台Web Server开(wan)发(ju)框架
 
 轻量级的,开源的,使用简单的,可自定义的
