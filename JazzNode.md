@@ -10,13 +10,13 @@ Node.js平台Web Server开(wan)发(ju)框架
 
 新安装的node.js环境下需要先安装以下插件（npm包管理工具安装）
 
-npm install mime
+> npm install mime
 
-npm install mysql
+> npm install mysql
 
-npm install art-template
+> npm install art-template
 
-npm install formidable
+> npm install formidable
 
 最后在终端或者控制台用node命令运行server_run.js
 
